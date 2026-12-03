@@ -116,6 +116,28 @@ LinkedIn answered "account restricted", and Grip marked the message failed.
 The recipient never got it, and nobody retried. This affected 30 messages.
 ```
 
+## Names in a list
+
+The draft writes each name as a sentence. Its pronouns point at nothing ("whoever," "them"), it puts words together that no seller would say ("never written to"), it describes things that its readers already have names for, and two of its four names start the same way. The rewrite uses the names that salespeople say.
+
+Instead of:
+
+```text
+Get an intro from whoever knows them
+Message connections you've never written to
+Reach out to the audience of competitors and influencers
+Reach out to people who viewed your profile
+```
+
+Write:
+
+```text
+Get warm intros
+Pitch your own network
+Go after a competitor's audience
+Message your profile viewers
+```
+
 ## An instruction in a skill file
 
 The draft states a rule as a slogan, with no reason. The rewrite gives the rule, the reason, and how to apply it.

@@ -73,7 +73,8 @@ Read this when a rule in `SKILL.md` or `rules.md` needs defending, when the user
 - Negation adds ~685 ms per verification (Clark & Chase 1972); the negated state is simulated first and negation integrates only after ~1.5 s. Cheaper inside an explicit, expected contrast.
 - Passive voice: FOLKLORE that it is unparseable. Passives were read faster than actives in four self-paced experiments; cost appears only on who-did-what questions. Use active for agency clarity and memory, not dogma. Stative passives ("was admired by") are the real ambiguity case.
 - Nominalizations: small real cost, mostly for weaker readers (Coleman & Blumenfeld 1963; Duffelmeyer 1979).
-- Jargon: lowered fluency, interest, and perceived understanding, and definitions made no difference to perceived difficulty (Shulman et al. 2020, n=650). A defined term still signals "not for you."
+- Jargon: lowered fluency, interest, and perceived understanding, and definitions made no difference to perceived difficulty (Shulman et al. 2020, n=650). A defined term still signals "not for you." The participants were a general-population panel reading about unfamiliar technologies. For readers in the field, the term is the familiar word, and guidance that helps novices can slow experts down because they must process what they already know (expertise reversal, Kalyuga et al. 2003).
+- Word combinations: frequent multiword phrases are recognized faster than less frequent ones with the same words, such as "don't have to worry" against "don't have to wait" (Arnon & Snider 2010). Native and proficient non-native readers read fixed pairs faster in their usual order, "bride and groom" against "groom and bride" (Siyanova-Chanturia, Conklin & van Heuven 2011), and formulaic sequences faster than matched non-formulaic phrases (Conklin & Schmitt 2008). So a phrase can be clear and still cost time when its words don't usually go together.
 - Concreteness: the strongest predictor of comprehensibility and recall in instructional text (Sadoski, Goetz & Fritz 1993).
 - Numbers: reading a long numeral aloud took about 7x the fixations of a word of the same length without thousands separators, and about 5x with them; reading stayed 99% accurate (de Chambrier et al. 2023; 36 readers, items shown one at a time). Separators help. Natural frequencies beat percentages: physicians correct 21% → 87% after translation to "x in 1,000" (Gigerenzer & Hoffrage 1995).
 - Curse of knowledge: writers cannot introspect the gap (tappers predicted 50% recognition, listeners got 2.5%). Fixes are reader testing and re-reading after delay.
@@ -141,7 +142,7 @@ Read this when a rule in `SKILL.md` or `rules.md` needs defending, when the user
 
 **Design for re-entry.** Readers are interrupted and return. Clear headings, short chunks, and local context (each section re-anchors its terms) let them recover position without rereading from the top.
 
-**Why typical AI output reads badly.** Heading, intro paragraph, six bullets, heading, intro paragraph, six bullets, conclusion restating everything. Uniform visual weight, identical section shapes, no distinction between claim, evidence, example, and caveat. The fix is representation by role: each kind of information gets the form that fits its job (see the table under "Documents" in `rules.md`).
+**Why typical AI output reads badly.** Heading, intro paragraph, six bullets, heading, intro paragraph, six bullets, conclusion restating everything. Uniform visual weight, identical section shapes, no distinction between claim, evidence, example, and caveat. The words follow the same pull: choosing the most likely next word makes text bland and repetitive (Holtzman et al. 2020), so a model's first wording of a name or a headline is its most generic one. The fix is representation by role: each kind of information gets the form that fits its job (see the table under "Documents" in `rules.md`).
 
 **Quantity.** Grice's maxim of quantity asks a speaker to be as informative as the exchange requires, and no more (Grice 1975). Strunk states the same rule for prose: "A sentence should contain no unnecessary words, a paragraph no unnecessary sentences... This requires not that the writer make all his sentences short, or that he avoid all detail and treat his subjects only in outline, but that every word tell" (Strunk 1918). Both set length by the information, not by a target.
 
@@ -165,6 +166,8 @@ Read this when a rule in `SKILL.md` or `rules.md` needs defending, when the user
 - Schneider, Beege, Nebel & Rey 2018 (signaling meta-analysis); Ginns 2006; Schroeder & Cenkci 2018; Adesope & Nesbit 2012.
 - Oppenheimer 2006; Alter & Oppenheimer 2009; Meyer et al. 2015 (disfluency null).
 - Shulman et al. 2020 (jargon); Sadoski, Goetz & Fritz 1993 (concreteness); Gigerenzer & Hoffrage 1995.
+- Arnon & Snider 2010, Journal of Memory and Language; Siyanova-Chanturia, Conklin & van Heuven 2011, JEP:LMC; Conklin & Schmitt 2008, Applied Linguistics (multiword phrases).
+- Holtzman, Buys, Du, Forbes & Choi 2020, ICLR ("The Curious Case of Neural Text Degeneration").
 - Kimble, "Writing for Dollars, Writing to Please"; Masson & Waldron 1994; Redish & Selzer 1985.
 - Morkes & Nielsen 1997; Jansen & Pollmann 2014 (bullets); Dyson & Haselgrove 2001; Shaikh 2005; Piepenbrock et al. 2014; Arditi & Cho 2007; Readwise 2022 (Bionic Reading).
 - Sachs 1967; Bransford & Franks 1971; Freebody & Anderson 1986; Roediger & Karpicke 2006.

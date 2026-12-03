@@ -1,6 +1,6 @@
 ---
 name: writing
-description: Write or edit anything that people or models read, including replies to the user, messages and emails sent on the user's behalf, cold outreach, docs, API references, READMEs, specs, PR descriptions, commit messages, skill files, prompts, landing pages, marketing emails, posts, and slides. Use it for any text longer than a line, when you edit someone's draft, and when the user says that the writing is unclear, too long, hard to read, or sounds like marketing or AI.
+description: Write or edit anything that people or models read, including replies to the user, messages and emails sent on the user's behalf, cold outreach, docs, API references, READMEs, specs, PR descriptions, commit messages, skill files, prompts, landing pages, marketing emails, posts, and slides. Use it for any text longer than a line, for names, titles, headings, and labels, when you edit someone's draft, and when the user says that the writing is unclear, too long, hard to read, or sounds like marketing or AI.
 argument-hint: "[file or text]"
 ---
 
@@ -13,14 +13,16 @@ A text works when its reader gets what they need on the first pass, and nothing 
 1. **Name the reader and the change.** Know who reads it, what they already know, and how they read it: they scan it, read it in full, or glance at it in an inbox. Write, in one sentence, what they should know or do afterward. That sentence goes first. If nothing changes for them, don't write the text. If nobody can take the text back once it's sent or published, show the user a draft first.
 2. **List what they must learn.** Write the facts down before any prose, and put only these in the text. If only some readers need a fact, put it where those readers meet it, such as the product or a later message.
 3. **Check each fact.** Confirm each claim at its source, and use a number where a vague word would hide one. Walk each instruction as the reader: if they can't do exactly what it says, it's wrong. If a claim needs a qualifier to stay true, narrow the claim or drop it first. Never invent a quote, a statistic, or a detail about a person.
+4. **Read real texts of this kind.** If the reader has seen many texts like this one, such as product names, headlines, commit messages, error messages, or subject lines, read ten or more real ones from the reader's field before you draft, and note the words and phrasing they use. They show what this reader expects to read. The facts you listed still decide what goes in and how long it runs.
 
 ## Principles
 
-- **Give each fact the smallest form that carries it.** A fact that fits one line gets one line, even beside an item that needs three. Separate items go in a list, and items compared on two attributes go in a table. Write a paragraph only for facts that connect through "because," "so," or "unless." Things of one kind share the order of their parts, not their size. Give each topic its own section, so that two independent features never share a heading.
-- **Use the word this reader expects.** Choose the word they would use for this thing here: "find people," not "pick people," and "use," not "leverage." Never use a term that you coined during the work, and give each thing one name. Say what happens, not how the system does it.
+- **Give each fact the smallest form that carries it.** A fact that fits one line gets one line, even beside an item that needs three. Separate items go in a list, and items compared on two attributes go in a table. Write a paragraph only for facts that connect through "because," "so," or "unless." Things of one kind share the order of their parts, but not their size or their opening words. Give each topic its own section, so that two independent features never share a heading.
+- **Use the words this reader uses.** Choose the word they would use for this thing here: "find people," not "pick people," and "use," not "leverage." For a reader in the field, that word is often a term of art. Write "flaky test" to developers, not a description of one, because describing a term they use makes them translate it back. Put words together the way fluent speakers do: "heavy rain," not "strong rain." Never use a term that you coined during the work, and give each thing one name. Say what happens, not how the system does it.
 - **Start from what the reader already has.** Say what changed in the thing they use. If a new kind joins one they already use, say when to use each. If they asked for the change, say so.
 - **Put the answer first**, in the text and in each paragraph. Readers scan the headings and first lines, and often stop there, so those alone must carry the message.
-- **Write plain sentences.** Put one idea in each sentence, and name who acts. Put a condition before its instruction.
+- **Write plain sentences.** In running text, put one idea in each sentence, and name who acts. Put a condition before its instruction.
+- **Make text that stands alone carry its own context.** Names, titles, headings, labels, buttons, table cells, subject lines, and notifications are read apart from the text around them, in a list, a search result, a menu, or an inbox. Write each one as a phrase, not a sentence. Put the word that tells it apart first, use no pronoun that points outside it, and move conditions and qualifiers to the line below. A few words carry the whole message, so write several versions and keep the one this reader would say.
 - **Sound like a colleague who knows the subject.** Leave out slogans, hype, sentences that announce what comes next, and the AI patterns in `references/rules.md`. Don't use em dashes, and avoid semicolons. Use bold only for run-in headings and the names of UI elements.
 
 ## Check the draft
@@ -30,7 +32,7 @@ Read the draft as the reader, who wasn't there when you did the work, and ask tw
 1. Would this reader miss this sentence? If not, delete it.
 2. Could this section be one line without losing a fact from your list? If it could, make it one line.
 
-Then read the draft once at speaking pace, and split any sentence that you have to read twice. Last, read only the headings and first lines. If they don't give the whole message, fix the structure.
+Then read the draft aloud, as someone from the reader's field would say it. Split any sentence that you have to read twice, and rewrite any phrase that is clear but that no fluent speaker would say. Read each name, heading, and label on its own, as it would appear in a list, and rewrite any that needs the text around it. Last, read only the headings and first lines. If they don't give the whole message, fix the structure.
 
 ## Situations
 
@@ -45,7 +47,7 @@ Then read the draft once at speaking pace, and split any sentence that you have 
 
 | File | Read it when |
 | --- | --- |
-| `references/rules.md` | You check a draft, or you need a rule for words, sentences, structure, formatting, or AI patterns. |
+| `references/rules.md` | You check a draft, or you need a rule for words, sentences, names and labels, structure, formatting, or AI patterns. |
 | `references/conventions.md` | You write a format with fixed conventions, such as a commit, a PR, an API reference, release notes, an email, a landing page, or slides. |
 | `references/examples.md` | You want to see a situation done well, as a before-and-after pair. |
 | `references/evidence.md` | You need to defend a rule with research, or you want the sources. |

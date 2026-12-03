@@ -10,7 +10,8 @@ Use these rules to choose each word:
 
 | Rule | Why | Instead of | Write |
 | --- | --- | --- | --- |
-| Use the word that the reader expects for this thing. | Readers predict the next word, and a predicted word is skipped more often and read faster (`evidence.md`, sections 1 and 3). Plain words also survive a translator (Google, "Write for a global audience"). | leverage, utilize, facilitate. Pick the people who fit. | use, help. Find the people who fit. |
+| Use the word that the reader expects for this thing. | Readers predict the next word, and a predicted word is skipped more often and read faster (`evidence.md`, sections 1 and 3). Plain words also survive a translator (Google, "Write for a global audience"). For a reader in the field, the expected word is often a term of art, and explaining a term that they use every day slows them down (`evidence.md`, section 3). | leverage, utilize, facilitate. Pick the people who fit. A test that passes and fails without a code change (to developers). | use, help. Find the people who fit. A flaky test. |
+| Put words together the way fluent speakers do. | Readers process a familiar word pair or phrase faster than the same words in an unusual combination (`evidence.md`, section 3). An unusual pairing reads as translated or generated, even when it's clear. | strong rain, do a mistake, people you've never written to (in a chat app) | heavy rain, make a mistake, people you've never messaged |
 | Use the reader's name for a thing, and give each thing one name. | A second name makes the reader wonder whether it's a second thing. | the endings sweep, then the cleanup job | the nightly cleanup |
 | Use numbers instead of vague words. | A reader can check a number, but not an adjective. | a large gap, many users | a 56 px gap, 32 of 112 rows |
 | Choose a specific verb. | Forms of "be," "occur," and "happen" hide the real action (Google, "Technical Writing One"). | The exception occurs when dividing by zero. | Dividing by zero raises the exception. |
@@ -21,7 +22,7 @@ Use these rules to choose each word:
 
 ## Sentences
 
-Use these rules to build each sentence:
+Use these rules to build each sentence. Names, headings, and labels follow the next section instead:
 
 | Rule | Why | Instead of | Write |
 | --- | --- | --- | --- |
@@ -34,6 +35,17 @@ Use these rules to build each sentence:
 | Say what is, not what isn't, when you can. | A positive statement is easier to act on (Strunk). | He wasn't often on time. | He was usually late. |
 | Don't split one idea into choppy fragments. | Fragments make the reader join the pieces themselves. A short sentence that holds a whole idea is not a fragment. | Previously this was manual. Now it's automatic. This saves time. | The task now runs automatically, which saves an hour a week. |
 
+## Text that stands alone
+
+Names, titles, headings, labels, buttons, table cells, subject lines, and notifications are read apart from the text around them, so the sentence rules above don't fit them. Use these rules instead:
+
+| Rule | Why | Instead of | Write |
+| --- | --- | --- | --- |
+| Write a phrase, not a sentence. Move the actor, conditions, and qualifiers to the line below. | Readers see about the first two words of a line or a link (`evidence.md`, section 2). A name also gets repeated and remembered, so each extra word costs every time. | Export the invoices that are overdue as a CSV file | Export overdue invoices |
+| Use no pronoun or pointer that refers outside the text. | The reader meets it without its context, so "it," "them," "this," and "whoever" point at nothing, and the reader has to guess what they mean (`evidence.md`, section 3, given-new). | Fix it now. Ask whoever knows them for an intro. | Fix the failed build. Get warm intros. |
+| Put the word that tells it apart from its neighbors first. | Readers decide from the first words, and they skip items that all start with the same words (`evidence.md`, section 2). | Learn about pricing, Learn about plans, Learn about billing | Pricing, Plans, Billing |
+| Write several versions, and keep the one that the reader would say. | The first wording that comes to mind is the most likely one, and the most likely wording is the most generic. A model's first wording is its most probable one by design (`evidence.md`, section 6). Reading the versions aloud finds the one a reader in the field would use. | One draft, kept | Five drafts, read aloud, one kept |
+
 ## Paragraphs and lists
 
 Use these rules to group sentences:
@@ -43,7 +55,7 @@ Use these rules to group sentences:
 | Start each paragraph with its point, and keep it to that point. | Readers often read only the first sentence (Google, "Technical Writing One"). A paragraph is as long as its point needs, and one sentence can be a paragraph. | A paragraph that builds up to its point at the end | The point first, then the support |
 | Put known information before new, and make each "this" point to the previous sentence. | The reader links each sentence to the last one. | A pronoun that points three sentences back | Repeat the noun. |
 | Say what a list or a table holds before its items. | The reader needs to know what the items are before reading them (Google, "Lists"). A heading that names them is enough. | Bullets with nothing that says what they are | A heading that names them, or a lead-in such as "Alerts now come in two kinds:" |
-| Keep the items of a list in the same grammatical form. | Items that look alike read as one set (Google, "Technical Writing One"). | Setup, configuring the server, and you deploy it | Set up, configure, and deploy |
+| Keep the items of a list in the same grammatical form, but start them with different words. | Items that look alike read as one set (Google, "Technical Writing One"). Items that all start with the same words get skipped (`evidence.md`, section 2). | Setup, configuring the server, and you deploy it. Configure the server, Configure the database, Configure the cache. | Set up, configure, and deploy. Set the server port, Size the database pool, Turn on the cache. |
 | If a list item needs more than two sentences, start it with a bold run-in heading. | Scanners read the heading and decide whether to read on (Google, "Text-formatting summary"). | A five-sentence bullet with no heading | **Prove each gap.** Then the reason and the method |
 | If the reader must read the items in order to make sense of them, write a paragraph. If a paragraph lists things, write a list. | A list drops "because" and "unless," and a paragraph hides separate items. | Bullets that build one argument | A short paragraph with "because" |
 | List as many items as there really are. | Padding a list to three for rhythm adds an item that says nothing. | fast, simple, and powerful | fast |
