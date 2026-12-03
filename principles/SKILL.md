@@ -56,6 +56,10 @@ Use the principles as follows:
 - **Fix Root Causes** (`references/fix-root-causes.md`). Find what causes the failure, and tell restoring service apart from fixing the cause. Use when you investigate a failure or a symptom that keeps coming back.
 - **Test Behavior, Not Implementation** (`references/test-behavior-not-implementation.md`). Call the code the way its users do, and compare the result with a literal expected value. Rewrite or delete a test that would still pass if every imported function returned nothing. Use when you write, change, or keep a test.
 
+## Analysis
+
+- **Earn Every Finding** (`references/earn-every-finding.md`). A finding is earned when it survives the checks that could have proved it wrong. Pin the question first, read the rows behind every total, compare like with like, separate pattern from cause, and report the range. Use when you analyze data: an exploration, a metric, a report, an experiment readout, or any number you present.
+
 ## Working with humans and agents
 
 - **Intent over Method** (`references/intent-over-method.md`). When you ask for, specify, or judge work, say what must be true, why, and how anyone can tell, and leave the method to whoever does it. Spell out a method only for a convention or a fact that they can't work out. Use when you delegate, write a spec, a ticket, or a brief, or give feedback.
