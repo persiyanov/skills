@@ -54,9 +54,9 @@ Case: <one real case>
 
 Today: <the case as it works now, or "nothing">
 
-A. <option>: <what differs in the same case, what it costs>
-B. <option>: <what differs in the same case, what it costs>
-C. <option>: <what differs in the same case, what it costs>
+- **A. <the option in a few words>.** <what differs in the same case, what it costs>
+- **B. <the option in a few words>.** <what differs in the same case, what it costs>
+- **C. <the option in a few words>.** <what differs in the same case, what it costs>
 
 How others do it: <other products or projects on this same question, linked to their own docs or code, or "none" and why>
 
@@ -69,7 +69,7 @@ How others do it: <other products or projects on this same question, linked to t
 ---
 ```
 
-One question per number. A choice has real options. The label is never the question; the Question line states it directly. The recommendation is never a bare letter: name the fact, so the user can disagree with the reason rather than ask for it. If a question can't be answered in a minute, the context is missing, or it needs its own rounds.
+One question per number. A choice has real options. Each option is its own list item and opens with its name in bold, so the user can scan the names before reading any. The label is never the question; the Question line states it directly. The recommendation is never a bare letter: name the fact, so the user can disagree with the reason rather than ask for it. If a question can't be answered in a minute, the context is missing, or it needs its own rounds.
 
 ## Actions
 
