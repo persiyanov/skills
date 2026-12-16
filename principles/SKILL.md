@@ -24,6 +24,7 @@ Use the principles as follows:
 - **Radical Simplicity** (`references/radical-simplicity.md`). Find the simplest complete design that the job and its real constraints allow: how you'd build it from day one, knowing what you know today. Aim there even when the way is longer, and question every choice that adds complexity. Use for every design and every change, and when the user says "common sense," "just works," or "from scratch," or the design feels harder than its purpose.
 - **Exhaust the Design Space** (`references/exhaust-the-design-space.md`). Compare real alternatives, find the fact that settles the choice, and bring one choice, not a list. Use when an important design choice is still unclear.
 - **Attack the Premise** (`references/attack-the-premise.md`). When fixes that share a premise keep failing, write the premise down and test it, instead of writing another fix that assumes it. Use when two or more such fixes have failed the same check.
+- **Solve the Class, Not the Case** (`references/solve-the-class-not-the-case.md`). Derive a rule, fix, or heuristic from the known problem and the process that make its cases, and prove it on cases you didn't build it from. Use when you write a rule, a fix, a heuristic, a prompt, or a test from a few examples, or when feedback arrives one case at a time.
 - **Encode Lessons in Structure** (`references/encode-lessons-in-structure.md`). Change what allows a mistake, and keep rules that need judgment short. Use when the same correction keeps coming up.
 
 ## People who use it
