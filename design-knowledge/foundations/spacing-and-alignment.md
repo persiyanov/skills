@@ -96,12 +96,12 @@ People read a screen from the top and from the leading edge, and the keyboard an
 
 ### 6. Nothing moves while the page loads or a control changes state
 
-Nothing moves unless the user moved it: reserve the space for content that arrives later, and a control keeps its size when its label or state changes.
+Nothing moves unless the user moved it: reserve the space for content that arrives later, and a control keeps its size and place when its label or state changes, apart from its pressed look.
 
 - **Why:** Content that moves after it appears makes people lose their place or press the wrong thing; a Cumulative Layout Shift of 0.1 or less counts as good (web.dev, "Optimize Cumulative Layout Shift").
-- **Applies when:** something visible moves that the user didn't ask to move, such as a button pushed aside when the button next to it changes its label, except the content below a section the user opens, which moves on purpose.
+- **Applies when:** something visible moves that the user didn't ask to move, such as a button pushed aside when the button next to it changes its label, except what the user's action makes room for, such as the content below a section they open or a row they add.
 - **Protects:** precision
-- **Check:** compare the screenshots of the loading and loaded states, and of the rest and hover states, for elements that moved. In the browser, a `PerformanceObserver` on `layout-shift` entries (ignoring those with `hadRecentInput`) reports shifts as they happen. Anything that moves without the user moving it fails.
+- **Check:** compare where everything sits before and after loading, and in each state a control can have, such as hover, open or busy, the control itself included. Movement that this rule doesn't allow fails. In the browser, keep scrollbars visible, because a page changes width when they go, and automated browsers hide them. A `PerformanceObserver` on `layout-shift` entries reports shifts during loading, but can't clear a press: it marks the shifts right after one as expected (`hadRecentInput`), and misses small ones.
 - **Fail:**
   - rows jump when an image without `width` and `height` loads;
   - a button grows when its label changes to "Saving…" and pushes the button beside it.

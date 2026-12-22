@@ -41,4 +41,4 @@ Use one page per piece of work, in the Paper file of the product, named `<work> 
 
 ## After Paper
 
-The user says when to build. After the build, run /design-review in full mode on the running product, unless /planning already did.
+The user says when to build. The build starts from the shared parts, as design-knowledge's "What depends on what" says. After the build, run /design-review in full mode on the running product, unless /planning already did.

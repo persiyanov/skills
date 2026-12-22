@@ -62,7 +62,7 @@ The foundation guides group their rules by kind of part, under Every level, Prim
 - **A question deep in the tree can change what's above it,** and it costs least while little depends on it.
 - **A value makes sense only once you know what it's for,** and values chosen before the whole that they serve end up tweaked one at a time. In Puckett's redesign, each value follows from what the look should convey: he names the attributes first, and then picks, for example, a corner radius that leans slightly friendly (Interface Craft, "Redesigning a Mobile Web App, Part 2"). A look is judged whole, and a shared part carries its look to every place it appears.
 - **How a part responds shows only in use,** in a running build.
-- **Building goes from shared parts up,** because pages are made of them, and a part that the product already has comes in finished.
+- **Building goes from shared parts up,** because pages are made of them and repeat their flaws. A part that the product already has comes in finished. A new or changed one is built and checked before the pages, beside the others of its kind and in each state the work needs.
 
 ## A part's place
 
