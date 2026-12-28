@@ -33,7 +33,8 @@ No screen could pass for another product's with the logos hidden, and no set of 
 - **Check:** put each main screen beside the same screen of each product in the product's standards, at the same size, with logos and names hidden. A screen that someone who knows those products could take for one of them fails. Then trace each set of values to where it came from: one copied whole from a single product fails. A value that leaves the common default with no ranked quality behind it fails rule 1.
 - **Fail:**
   - three directions for a redesign, each with one reference product's palette, type and panels;
-  - a main button in another product's signature color and shape, picked because that product looks good.
+  - a main button in another product's signature color and shape, picked because that product looks good;
+  - a model's default look, such as a cream background, an italic accent word in the headline and numbered section labels, that no ranked quality asks for.
 - **Pass:**
   - a gray scale tinted with the hue of the product's own logo;
   - a pager in the usual place, beside a type scale and a shape system that no single product uses.

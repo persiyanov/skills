@@ -79,7 +79,7 @@ Some confirmed findings are not fixed:
 3. Repair every fix the verifier broke, and apply every better form it wrote out that /principles settle. Do this here, without going back to Find, and have a fresh verifier check the changes.
 4. Send a better form that /principles cannot settle to Needs your decision.
 5. When a second round of fixes fails on the same premise, stop fixing. Read Attack the Premise in /principles, name the premise, and take it back to the spec.
-6. When a change made after this run's verification touches the logic that was reviewed or fixed, give that change its own verifier before you report the work ready. A merge needs one only when it changes that logic or something that calls it.
+6. When a change made after this run's verification touches the logic that was reviewed or fixed, give that change its own verifier before you report the work ready. A merge needs one only when it changes that logic, something that calls it, or something it relies on.
 
 ## 6. Report
 
