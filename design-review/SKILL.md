@@ -1,12 +1,12 @@
 ---
 name: design-review
-description: 'Review or critique a UI or a design in any medium, such as a running app or Paper frames, before or after it ships: fresh subagents look through ten lenses in four groups (concept, simplicity, functional, craft), each failure comes with its proof, and the report lists them in the order to fix them. Light mode (one subagent per group) unless you say "full". To change the design, use /designing.'
+description: 'Review or critique a UI or a design in any medium, such as a running app or Paper frames, before or after it ships: fresh subagents look through ten lenses in four groups (concept, simplicity, functional, craft), each failure comes with its proof, and the report marks them on screenshots with proposed fixes, in the order to fix them. Light mode (one subagent per group) unless you say "full". To change the design, use /designing.'
 argument-hint: "<target> [full]"
 ---
 
 # Design review
 
-Use this skill to find, with fresh eyes, every way a design falls short of its bar, and to prove each failure. You report, and never change the design. Each lens runs as a fresh subagent that had no part in making the design, because the designer knows why each part is there and can't see it the way a newcomer does.
+Use this skill to find, with fresh eyes, every way a design falls short of its bar, and to prove each failure. You report and propose fixes, and never change the design. Each lens runs as a fresh subagent that had no part in making the design, because the designer knows why each part is there and can't see it the way a newcomer does.
 
 ## The lenses
 
@@ -42,21 +42,18 @@ A lens is one way of finding problems: one question, with its own input, method 
    - Give each finder the opening of `references/lenses.md` and its lens's section, the target, the medium, the tasks and the parts of the record that its lens names, and nothing else about the work: no reasons from the designer, and no other lens's findings. Mark each guess in it as one, because a finder takes what it's given as true.
    - From scratch gets only the problem, the people, their jobs and the data, and the design in a second message, after its own answer, because whatever it sees first shapes that answer.
    - In Claude Code, launch every subagent, finders and verifier alike, with model `opus` and effort `medium`.
-3. **Merge:** wait for every finder. Merge findings that name the same element and the same cause, keeping the most concrete proof, and group the rest by the decision that causes them, because one fix at the cause removes several failures. In the findings file, quote each finder's problem and proof as it wrote them, with a status, and never a fix, because a later check that reads a fix checks the fix instead of the problem.
-4. **Check** each finding by trying to reproduce it from its proof, and label it CONFIRMED, DISPROVED or UNPROVEN, quoting the proof. Unsure is UNPROVEN, never DISPROVED, and a finding stays even when it seems minor.
+3. **Merge:** wait for every finder. Merge findings that name the same element and the same cause, keeping the most concrete proof, and group the rest by the decision that causes them, because one fix at the cause removes several failures. In the findings file, quote each finder's problem and proof as it wrote them, with a status, and never a fix, because a later check that reads a fix checks the fix instead of the problem. Proposed fixes go in the report only.
+4. **Check** each finding by trying to reproduce it from its proof, and label it CONFIRMED, DISPROVED or UNPROVEN, quoting the proof. Unsure is UNPROVEN, never DISPROVED, and a finding stays even when it seems minor. While each finding is in front of you, save an unmarked screenshot of it, with the element's box and the state, window and data that show it, because the report marks that screenshot, and a later before and after needs the same one.
 5. **Report,** as "What to return" describes.
 
 ## Verifying fixes
 
-After the findings are fixed, a fresh subagent checks the fixes, as `references/verify.md` describes. Give it the fixed findings as the findings file quotes them, the design before and after, the record, and the Look, Detail and Access sections of `references/lenses.md`, and never the fixer's description of the fixes.
+After the findings are fixed, a fresh subagent checks the fixes, as `references/verify.md` describes. Give it the fixed findings as the findings file quotes them, the design before and after, the record, and the Look, Detail and Access sections of `references/lenses.md`, and never the fixer's description of the fixes or the report's proposed ones. Then report again, with the fixes that hold as before and after pairs.
 
 ## What to return
 
-1. **The verdict,** in one line: the target passes, with no confirmed finding, or how many findings in which groups, from how many causes, and whether each person can do their job.
-2. **The findings, in fix order:** Concept, Simplicity, Functional, Craft, and within a group, the cause that reaches most parts first. For each: a number, a short title and its lens; what happens, with the proof its lens asks for and where to see it (a screenshot and place, or a file and line); the part where its cause sits, which can differ from where it shows; and, for a change, whether the change brought it. Describe the problem, and leave the fix to the designer, who weighs each fix against the whole design. Report a failure in a shared part once, with every place it appears.
-3. **Unproven findings,** each with what would prove or disprove it.
-4. **Not covered:** what the medium couldn't show, the rules a finder couldn't check, and each question that only real users can answer, with the test that would settle it. Ask the user those that would change the design, because they may already know.
+Report in the format of `references/report.md`: the verdict, the annotated screenshots, a table of the findings in fix order, the unproven findings with what would settle each, and what wasn't covered. After a review, each note on a screenshot holds the problem and a proposed fix. After the fixes are built and hold, the report shows the screens before and after, side by side.
 
-## When the user runs a review
+Not covered holds what the medium couldn't show, the rules a finder couldn't check, and each question that only real users can answer, with the test that would settle it. Ask the user those that would change the design, because they may already know.
 
-Take the target as they named it, and ask only when it's unclear. Show each finding where it is, as a marked screenshot of a running app or a marked frame on Paper, and say where they are.
+When the user runs a review, take the target as they named it, and ask only when it's unclear.
