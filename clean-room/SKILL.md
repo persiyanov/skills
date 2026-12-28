@@ -1,8 +1,7 @@
 ---
 name: clean-room
-description: >-
-  Get an independent decision from a fresh agent that receives a neutral brief
-  and none of the current conversation. 
+description: Get an independent decision from a fresh agent that receives a neutral brief and none of the current conversation. Use only when the user types /clean-room.
+disable-model-invocation: true
 ---
 
 # Clean room

@@ -2,12 +2,12 @@
 
 Build the report from the findings file, in the format below.
 
-- The first line gives the conclusion, the number of findings, the number of root causes, the status counts for correctness and for shape, and the disproved count. The counts add up to the number of findings in the file. Do not count table rows.
-- Leave disproved findings out of the tables. The findings file lists each with its proof.
+- The first line gives the conclusion, the number of findings, the number of root causes, the status counts for correctness and for shape, and the disproved and dropped counts. The counts add up to the number of findings in the file. Do not count table rows.
+- Leave disproved and dropped findings out of the tables. The findings file lists each with its proof or reason.
 - Write Needs your decision as a /grilling round, so the user can answer from the report.
 
 ```markdown
-**Fix first.** 10 findings from 4 causes. Correctness: 1 fixed, 1 open, 1 unproven. Shape: 1 fixed, 1 left, 1 your decision. 4 disproved.
+**Fix first.** 10 findings from 4 causes. Correctness: 1 fixed, 1 open, 1 unproven. Shape: 1 fixed, 1 left, 1 your decision. 4 disproved, 0 dropped.
 
 Target: branch `feat/json-export` against `main`, spec `docs/specs/report-export.md`.
 

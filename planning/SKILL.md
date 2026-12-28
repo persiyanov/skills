@@ -26,7 +26,7 @@ Default to one PR per plan. If multi-repo, one PR per repo. Unless there's a str
 
 With one ticket, skip this step and start building.
 
-Otherwise write the plan in the format under Files, and check that everything the spec asks for falls under a ticket. Then /show-me the plan and what each ticket changes, as it is today and as proposed. Ask for plan approval.
+Otherwise write the plan in the format under Files, and check that everything the spec asks for falls under a ticket. Then /show-me the plan and what each ticket changes, as it is today and as proposed, and start building. The approved spec already covers the plan, so wait for an answer only when the plan changes something the user decided or adds a cost or a risk they haven't seen.
 
 ## 4. Build
 
@@ -47,7 +47,7 @@ If an acceptance check or the next ticket needs a merge, a deploy or a person, s
 ## 5. Open the PR
 
 1. Its linters and affected tests pass.
-2. Run /zen-review on its full diff and verify its fixes. When the PR changes what people see, also run /design-review in full mode on the build.
+2. Run /zen-review on its full diff and verify its fixes. When the PR changes what people see, also run /design-review on the build: full mode for a new page or journey, light mode otherwise.
 3. Open the PR once you judge it ready. The description says how it was validated, the reviews included, and links the spec.
 
 ## 6. Get it merge-ready

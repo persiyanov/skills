@@ -1,15 +1,12 @@
 ---
 name: cut-state
-description: >-
-  Find state in a codebase that doesn't earn its place, read the worst parts until you understand
-  them, and remove it. Use for /cut-state, and whenever the user says too much state, reduce state,
-  state audit, "this state makes no sense", or wants a net-diff cut driven by what the code stores,
-  even if they only point at a module. Not for bug hunts or tidying a diff.
+description: Find stored state that doesn't earn its place in a codebase, and remove it. Use only when the user types /cut-state.
+disable-model-invocation: true
 ---
 
 # Cut state
 
-Every stored fact is a promise that each later change must keep true. Remove the ones that don't earn it. The measure is the maintainer's cognitive load. A net-diff target (-500 unless the user names one) only says how far to keep looking, so never pad it.
+Every stored fact is a promise that each later change must keep true. Remove the ones that don't earn it. The measure is the maintainer's cognitive load. If the user names a net-diff target, it only says how far to keep looking, so never pad it.
 
 Prefer, in order:
 

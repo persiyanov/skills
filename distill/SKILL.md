@@ -1,18 +1,7 @@
 ---
 name: distill
-description: >-
-  A contract is any guarantee someone relies on: an API shape, a schema, an invariant, an error code, a
-  config key, a process rule. Distill asks whether each one should exist in its current form and
-  proposes the smallest correct contract. Targets: a diff, PR, or branch; an existing product,
-  subsystem, component, or module; a spec, proposal, or plan before its design is final; or a list
-  of review findings that keeps growing.
-  Use when the user says "distill", "recontract", "zoom out", "rethink the approach", "reduce
-  entropy", "simplify the contract", "in an ideal world what do we do", says something is "too
-  complex", "over-engineered", or "doesn't feel right", asks why review keeps finding new
-  problems, or wants a design-level review. Unlike simplify (behavior-preserving) it may propose
-  behavior and requirement changes. Unlike code-review it looks at contracts, not bugs. Use
-  zen-review when a change also needs correctness and shape review. Proposal-only: it never
-  applies changes.
+description: Ask whether each contract in a change, a subsystem, a spec or a list of review findings should exist, and propose the smallest correct one. Proposal only. Use only when the user types /distill.
+disable-model-invocation: true
 ---
 
 # /distill: the smallest correct contract

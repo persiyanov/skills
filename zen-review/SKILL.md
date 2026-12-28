@@ -45,8 +45,8 @@ Review, fix, and verify without stopping to ask. In report-only or review-only m
 ## 3. Check
 
 1. Check every finding in the list. Try to confirm it or break it in the code, and test it against its angle's definition of a candidate in the reference file.
-2. Label each finding CONFIRMED, DISPROVED, or UNPROVEN. A DISPROVED finding is a false positive. Quote the proof: the line of code, the rule file that lists it as not a finding, or the sentence in the reference file that says it is not a candidate. Unsure is UNPROVEN, never DISPROVED.
-3. Do not disprove or drop a finding because it seems unimportant or minor.
+2. Label each finding CONFIRMED, DISPROVED, or UNPROVEN, or DROPPED as step 3 says. A DISPROVED finding is a false positive. Quote the proof: the line of code, the rule file that lists it as not a finding, or the sentence in the reference file that says it is not a candidate. Unsure is UNPROVEN, never DISPROVED.
+3. A confirmed finding must name who is harmed and how: a user, a caller, an operator, or the person who next changes this code. If it can't, drop it from the report and record it in the findings file as DROPPED, with one line on why. A small harm is still a harm.
 
 ## 4. Fix
 
@@ -79,7 +79,7 @@ Some confirmed findings are not fixed:
 3. Repair every fix the verifier broke, and apply every better form it wrote out that /principles settle. Do this here, without going back to Find, and have a fresh verifier check the changes.
 4. Send a better form that /principles cannot settle to Needs your decision.
 5. When a second round of fixes fails on the same premise, stop fixing. Read Attack the Premise in /principles, name the premise, and take it back to the spec.
-6. Give any change made after this run's verification (a decision from the spec, a bot finding, a merge) its own verifier before you report the work ready.
+6. When a change made after this run's verification touches the logic that was reviewed or fixed, give that change its own verifier before you report the work ready. A clean merge or an edit elsewhere needs none.
 
 ## 6. Report
 

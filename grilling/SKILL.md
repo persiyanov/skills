@@ -5,17 +5,17 @@ description: Question the user until you both understand a plan, decision, idea 
 
 # Grilling
 
-**Every skill named here is required.** When a step names one (/name), invoke it with the Skill tool at that step and follow it in full. Working from memory of a skill is not following it; after a compaction, read it again.
+When a step names a skill (/name), load it at that step and follow it, and load it again after a compaction, because a summary loses its details.
 
 Keep interviewing the user until you reach a shared understanding. Map what is being decided as a dependency tree: each decision leads to the decisions that depend on it.
 
-**Use /principles.** As each decision opens, read the principles that apply to it in full; base your options and recommendations on them. Before you show a round, check each option against Common Sense: a plain question the user asks first is one you skipped.
+**Use /principles.** Base your options and recommendations on the principles that apply to each decision. Before you show a round, check each option against Common Sense: a plain question the user asks first is one you skipped.
 
 ## What to find, what to ask
 
 **Understand first.** Read the code, docs and data, and run the cheap check (/principles: Know What Is True). Then think it through yourself: the real need behind the request, what must be true for it to work, the options down to the simplest and doing nothing, and how each one fails.
 
-Finding facts is your job, never the user's: the code, logs, CLIs, docs and live checks are yours to use. When a question needs a fact, start a subagent to find it, and don't block on it: a running search is an unresolved dependency, so only the questions that depend on it wait. A choice the facts settle is not a question; it goes into the artifact with its source, and the round reports it with what you found.
+Finding facts is your job, never the user's: the code, logs, CLIs, docs and live checks are yours to use. When a question needs a fact, look it up yourself, and start a subagent only for a large, separate search. Don't block on it: a running search is an unresolved dependency, so only the questions that depend on it wait. A choice the facts settle is not a question; it goes into the artifact with its source, and the round reports it with what you found.
 
 Ask what only the user knows: their values, their customers, their taste, context you can't look up, and every choice the facts don't settle.
 
@@ -37,7 +37,7 @@ A question takes its form from what its answer needs. All three forms keep the l
 - **Whether something is true:** the claim, the evidence for and against with sources, what follows either way, and what would change your mind.
 - **What only the user knows or wants:** an open question and what depends on the answer. Leave out options and a recommendation, because they would answer for the user.
 
-For a choice, show the artifact it changes with /show-me: the part of the spec, a flow, a schema, the user's own plan. Run one real case through today and every option, side by side, or stacked under the same labels when that's too wide. That comparison is the option list, so each option appears once. A choice can't be judged from the recommended option alone: the user has to see what they would be turning down.
+For a choice, show the artifact it changes with /show-me: the part of the spec, a flow, a schema, the user's own plan. When the options behave differently, run one real case through today and every option, side by side, or stacked under the same labels when that's too wide. That comparison is the option list, so each option appears once. When a sentence shows the difference, the sentence is enough: leave out Case and Today. A choice can't be judged from the recommended option alone: the user has to see what they would be turning down.
 
 Write the context for someone who missed your research: who it affects, and what each name means.
 
@@ -58,7 +58,7 @@ Today: <the case as it works now, or "nothing">
 - **B. <the option in a few words>.** <what differs in the same case, what it costs>
 - **C. <the option in a few words>.** <what differs in the same case, what it costs>
 
-How others do it: <other products or projects on this same question, linked to their own docs or code, or "none" and why>
+How others do it: <only when convention could decide the question: other products or projects, linked to their own docs or code>
 
 ➡️ <your recommendation, and the fact that favors it over the next best option>
 

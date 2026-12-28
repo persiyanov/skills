@@ -21,13 +21,15 @@ Run /grilling. After each round, write what it settled into the spec and show th
 
 ## 3. Review
 
-Ask three fresh subagents to review the spec. Give each only its task, the spec's path and the code.
+Ask a fresh subagent to review the spec. Give it only its task, the spec's path and the code. It takes each consumer and tries the design the way they would, traces one real case through it, and checks every claim the spec makes about how things work today.
+
+When the change is hard to undo, split the review among three instead:
 
 - One takes each consumer and tries the design the way they would.
 - One traces one real case through the design and checks every claim the spec makes about how things work today.
 - One gets the Problem section instead of the spec's path, so the Solution can't shape its answer, and works out how it should've been done from day one, the simplest and most standard way. Each difference from the Solution is a finding.
 
-Each reports only what would change the design or block building.
+Every reviewer reports only what would change the design or block building.
 
 Verify each finding. If it changes what the user decided or asked for, ask them. Otherwise fix the spec.
 

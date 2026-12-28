@@ -44,7 +44,7 @@ Names, titles, headings, labels, buttons, table cells, subject lines, and notifi
 | Write a phrase, not a sentence. Move the actor, conditions, and qualifiers to the line below. | Readers see about the first two words of a line or a link (`evidence.md`, section 2). A name also gets repeated and remembered, so each extra word costs every time. | Export the invoices that are overdue as a CSV file | Export overdue invoices |
 | Use no pronoun or pointer that refers outside the text. | The reader meets it without its context, so "it," "them," "this," and "whoever" point at nothing, and the reader has to guess what they mean (`evidence.md`, section 3, given-new). | Fix it now. Ask whoever knows them for an intro. | Fix the failed build. Get warm intros. |
 | Put the word that tells it apart from its neighbors first. | Readers decide from the first words, and they skip items that all start with the same words (`evidence.md`, section 2). | Learn about pricing, Learn about plans, Learn about billing | Pricing, Plans, Billing |
-| Write several versions, and keep the one that the reader would say. | The first wording that comes to mind is the most likely one, and the most likely wording is the most generic. A model's first wording is its most probable one by design (`evidence.md`, section 6). Reading the versions aloud finds the one a reader in the field would use. | One draft, kept | Five drafts, read aloud, one kept |
+| For a name or a headline that customers will see, write several versions, and keep the one that the reader would say. | The first wording that comes to mind is the most likely one, and the most likely wording is the most generic. A model's first wording is its most probable one by design (`evidence.md`, section 6). Reading the versions aloud finds the one a reader in the field would use. | One draft, kept | Five drafts, read aloud, one kept |
 
 ## Paragraphs and lists
 
@@ -99,7 +99,7 @@ Use these rules for formatting:
 | Use code font for code, file names, commands, and field names. | It shows the reader exactly what to type. |
 | Use sentence case for headings. | A heading then reads like a normal sentence, and both Google and Microsoft default to it (Microsoft, "Top 10 tips"). |
 | Use the serial comma: "zones, regions, and multi-regions." | It prevents misreading a list (Google, "Commas"). |
-| Don't use em dashes, and avoid semicolons. Use a period, a comma, or a colon. | Models overuse em dashes, and a period, a comma, or a colon always works instead. A semicolon usually joins two sentences that read better apart (Google, "Semicolons"). |
+| In replies to the user and in Grip's copy, don't use em dashes, and avoid semicolons. Use a period, a comma, or a colon. | Models overuse em dashes, and a period, a comma, or a colon always works instead. A semicolon usually joins two sentences that read better apart (Google, "Semicolons"). |
 | Use colons for lists, labels, and quotes, not to reveal a point. | A colon reveal is a setup for drama. |
 | Leave out exclamation points and emoji in headings. | They read as hype (Google, "Voice and tone"). |
 | Write dates so that no reader can misread them: "Nov 15, 2026" or "2026-11-15." | "11/12" means two different days in the US and in Europe. |

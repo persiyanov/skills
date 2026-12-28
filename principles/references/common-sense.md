@@ -29,7 +29,7 @@ Picture it happening for real: a real person, on a real day, the tenth time as w
 
 ## Does it hold together
 
-- **Can I state the rule in one sentence, with no "except"?** "Always" and "never" beat conditions. A rule that needs exceptions is the wrong rule: replace it or drop it.
+- **Can I state the rule in one sentence, with its reason?** The reason tells people where the rule stops. A rule that needs a list of exceptions is probably the wrong rule: replace it or drop it. Don't turn a preference or a single case into "always" or "never".
 - **Why is this case different?** Without a reason it isn't. Examples: one member losing access while the others keep theirs, a reply handled differently from the sweep, connect and reconnect built as two flows.
 - **Is it one thing or the other?** A halfway state reads as an accident: an icon that turns green and then goes back to ink, a compatibility layer nobody needs. Pick one end and commit to it.
 - **Do these really depend on each other?** When two concerns are tied together, ask whether you can separate them.

@@ -4,4 +4,4 @@ interface:
   default_prompt: "Use $readback to clearly restate my request so I can confirm we're aligned."
 
 policy:
-  allow_implicit_invocation: true
+  allow_implicit_invocation: false
