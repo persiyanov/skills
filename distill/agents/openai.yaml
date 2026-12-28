@@ -1,0 +1,7 @@
+interface:
+  display_name: "distill"
+  short_description: "Propose the smallest correct contract"
+  default_prompt: "Use $distill to propose the smallest correct contract for this change."
+
+policy:
+  allow_implicit_invocation: false

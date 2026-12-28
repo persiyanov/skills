@@ -37,7 +37,7 @@ A question takes its form from what its answer needs. All three forms keep the l
 - **Whether something is true:** the claim, the evidence for and against with sources, what follows either way, and what would change your mind.
 - **What only the user knows or wants:** an open question and what depends on the answer. Leave out options and a recommendation, because they would answer for the user.
 
-For a choice, show the artifact it changes with /show-me: the part of the spec, a flow, a schema, the user's own plan. When the options behave differently, run one real case through today and every option, side by side, or stacked under the same labels when that's too wide. That comparison is the option list, so each option appears once. When a sentence shows the difference, the sentence is enough: leave out Case and Today. A choice can't be judged from the recommended option alone: the user has to see what they would be turning down.
+For a choice, show the artifact it changes with /show-me: the part of the spec, a flow, a schema, the user's own plan. When the options behave differently, run one real case through today and every option, side by side, or stacked under the same labels when that's too wide. That comparison is the option list, so each option appears once. A choice can't be judged from the recommended option alone: the user has to see what they would be turning down.
 
 Write the context for someone who missed your research: who it affects, and what each name means.
 
@@ -50,7 +50,7 @@ Round <n>: <topic>, <count> questions
 
 Question: <the question>
 
-Case: <one real case>
+Case: <one real case; leave out Case and Today when each option's own line shows the difference>
 
 Today: <the case as it works now, or "nothing">
 

@@ -27,14 +27,13 @@ The product's look is a few choices made once for the whole product, and every p
 
 No screen could pass for another product's with the logos hidden, and no set of values comes whole from one product: its palette, its type, its shapes, or the way its surfaces sit. The product follows the conventions that most products share, such as where a pager goes or what a checkbox looks like, because people already know them. It leaves what is typical only where one of its ranked qualities asks for it, and stays typical enough to read at once.
 
-- **Why:** people prefer a design that is new while it still looks typical of its kind, and novelty that breaks typicality loses them (Hekkert et al. 2003). A look shared with competitors is a weak way to be recognized, and a choice made for its obvious meaning, such as green for sustainability, is often the one competitors made too (Romaniuk 2025). A first idea tends to repeat the examples a designer has just seen (Jansson and Smith 1991), so a look drawn after studying one product often comes out as that product. A coding agent asked for a page with no direction falls back on a few default styles, and naming them works better than asking it to avoid a generic look (Anthropic, "Prompting Claude Opus 5.5").
+- **Why:** people prefer a design that is new while it still looks typical of its kind, and novelty that breaks typicality loses them (Hekkert et al. 2003). A look shared with competitors is a weak way to be recognized, and a choice made for its obvious meaning, such as green for sustainability, is often the one competitors made too (Romaniuk 2025). A first idea tends to repeat the examples a designer has just seen (Jansson and Smith 1991), so a look drawn after studying one product often comes out as that product.
 - **Applies when:** the main pages of a product's interface, except conventions that most products share.
 - **Protects:** coherence
 - **Check:** put each main screen beside the same screen of each product in the product's standards, at the same size, with logos and names hidden. A screen that someone who knows those products could take for one of them fails. Then trace each set of values to where it came from: one copied whole from a single product fails. A value that leaves the common default with no ranked quality behind it fails rule 1.
 - **Fail:**
   - three directions for a redesign, each with one reference product's palette, type and panels;
-  - a main button in another product's signature color and shape, picked because that product looks good;
-  - an agent's default styles with no ranked quality that asks for them: a cream or off-white background, one italic or serif word in a headline, numbered "01 / 02 / 03" section labels, monospace labels, pill buttons everywhere, or a colored stripe down a card's edge that carries no meaning.
+  - a main button in another product's signature color and shape, picked because that product looks good.
 - **Pass:**
   - a gray scale tinted with the hue of the product's own logo;
   - a pager in the usual place, beside a type scale and a shape system that no single product uses.

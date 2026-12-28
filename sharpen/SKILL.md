@@ -1,6 +1,6 @@
 ---
 name: sharpen
-description: Work out the expert approach, what the user is really after, and the right level of specification, then do the task. Use only when the user types /sharpen.
+description: Work out the expert approach, what the user is really after, and the right level of specification, then do the task. Use only when the user asks for it by name, such as /sharpen or $sharpen.
 disable-model-invocation: true
 ---
 

@@ -36,7 +36,7 @@ Review, fix, and verify without stopping to ask. In report-only or review-only m
 2. Give each finder these and nothing else: the target's root, the base ref, the file list from Scope, the spec path, its reference file (`references/correctness.md` or `references/shape.md`), the names of its angles, and the repo's rule files that cover the changed paths. The rule files are CLAUDE.md, AGENTS.md, CONTRIBUTING, any rule file in a directory above a changed file, and the policies those files name. Put these instructions in the prompt:
    - A rule file's "Not a finding" list is binding. Do not return a candidate it names.
    - First list what you must cover: every changed file and every definition the change adds or removes. Then work through the whole list. A full diff is often longer than one command's output shows, so read it in parts.
-   - Finish each of your angles. Return every candidate that meets the reference file's definition, strongest first. For each, give `file:line`, the angle name, and one line on what is wrong.
+   - Finish each of your angles. Return every candidate that meets the reference file's definition, strongest first. For each, give `file:line`, the angle name, one line on what is wrong, and one line on who is harmed and how.
    - Never edit files and never start subagents. Read history only with `git show`, `git log`, and `git diff`.
 3. Wait until every finder has returned, then gather every candidate.
 4. Merge candidates that name the same line or the same mechanism, and keep the most concrete one. The result is the finding list. Group its findings by root cause: the rule, the mechanism, or the fact missing from the model behind them.
@@ -46,7 +46,7 @@ Review, fix, and verify without stopping to ask. In report-only or review-only m
 
 1. Check every finding in the list. Try to confirm it or break it in the code, and test it against its angle's definition of a candidate in the reference file.
 2. Label each finding CONFIRMED, DISPROVED, or UNPROVEN, or DROPPED as step 3 says. A DISPROVED finding is a false positive. Quote the proof: the line of code, the rule file that lists it as not a finding, or the sentence in the reference file that says it is not a candidate. Unsure is UNPROVEN, never DISPROVED.
-3. A confirmed finding must name who is harmed and how: a user, a caller, an operator, or the person who next changes this code. If it can't, drop it from the report and record it in the findings file as DROPPED, with one line on why. A small harm is still a harm.
+3. To be CONFIRMED, a finding must also name a concrete harm: who is harmed (a user, a caller, an operator, or the person who next changes this code) and what they would get wrong, lose, or have to redo. Otherwise label it DROPPED, with one line on why. A small harm is enough, but "it departs from a rule" is not one.
 
 ## 4. Fix
 
@@ -79,7 +79,7 @@ Some confirmed findings are not fixed:
 3. Repair every fix the verifier broke, and apply every better form it wrote out that /principles settle. Do this here, without going back to Find, and have a fresh verifier check the changes.
 4. Send a better form that /principles cannot settle to Needs your decision.
 5. When a second round of fixes fails on the same premise, stop fixing. Read Attack the Premise in /principles, name the premise, and take it back to the spec.
-6. When a change made after this run's verification touches the logic that was reviewed or fixed, give that change its own verifier before you report the work ready. A clean merge or an edit elsewhere needs none.
+6. When a change made after this run's verification touches the logic that was reviewed or fixed, give that change its own verifier before you report the work ready. A merge needs one only when it changes that logic or something that calls it.
 
 ## 6. Report
 

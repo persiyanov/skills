@@ -21,15 +21,13 @@ Run /grilling. After each round, write what it settled into the spec and show th
 
 ## 3. Review
 
-Ask a fresh subagent to review the spec. Give it only its task, the spec's path and the code. It takes each consumer and tries the design the way they would, traces one real case through it, and checks every claim the spec makes about how things work today.
-
-When the change is hard to undo, split the review among three instead:
+Ask a fresh subagent to review the spec. Give it only its task, the spec's path and the code. It does the first two jobs below. When the change is hard to undo, use three subagents instead, one for each job:
 
 - One takes each consumer and tries the design the way they would.
 - One traces one real case through the design and checks every claim the spec makes about how things work today.
 - One gets the Problem section instead of the spec's path, so the Solution can't shape its answer, and works out how it should've been done from day one, the simplest and most standard way. Each difference from the Solution is a finding.
 
-Every reviewer reports only what would change the design or block building.
+Each reports only what would change the design or block building.
 
 Verify each finding. If it changes what the user decided or asked for, ask them. Otherwise fix the spec.
 
@@ -41,4 +39,4 @@ When the change alters what people see, run /designing on the reviewed spec. The
 
 Show only the change, the summary, the decisions you made and what review changed, in that order. Show the change with /show-me on a real case for each consumer: what they get today beside what they get after the spec. Compare with what runs today rather than an earlier draft, because the round diffs showed how the spec changed, and the user approves what changes for its consumers. With a design, show what people see: the design as it stands on its Paper page, beside today's.
 
-One approval covers the spec and its design: with a design, ask for it once the design's last step is settled on Paper. When they approve, set the status to Approved and move on to /planning. If you return to an approved spec, set it back to Draft and get approval again.
+One approval covers the spec and its design: with a design, ask for it after /designing's check of the whole design. When they approve, set the status to Approved and move on to /planning. If you return to an approved spec, set it back to Draft and get approval again.

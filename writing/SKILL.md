@@ -23,7 +23,7 @@ A text works when its reader gets what they need on the first pass, and nothing 
 - **Put the answer first**, in the text and in each paragraph. Readers scan the headings and first lines, and often stop there, so those alone must carry the message.
 - **Write plain sentences.** In running text, put one idea in each sentence, and name who acts. Put a condition before its instruction.
 - **Make text that stands alone carry its own context.** Names, titles, headings, labels, buttons, table cells, subject lines, and notifications are read apart from the text around them, in a list, a search result, a menu, or an inbox. Write each one as a phrase, not a sentence. Put the word that tells it apart first, use no pronoun that points outside it, and move conditions and qualifiers to the line below. For a name or a headline that customers will see, write several versions and keep the one this reader would say.
-- **Sound like a colleague who knows the subject.** Leave out slogans, hype, sentences that announce what comes next, and the AI patterns in `references/rules.md`. In replies to the user and in Grip's copy, don't use em dashes, and avoid semicolons. When you edit someone else's text, keep their punctuation.
+- **Sound like a colleague who knows the subject.** Leave out slogans, hype, sentences that announce what comes next, and the AI patterns in `references/rules.md`. In replies to the user and in Grip's copy, don't use em dashes, and avoid semicolons.
 
 ## Check the draft
 
@@ -38,7 +38,7 @@ Then read the draft aloud, as someone from the reader's field would say it. Spli
 
 - **Replying to the user in a chat.** Lead with the result, use plain English at about B2 level, and don't narrate your steps. If you need a decision, end with that one question.
 - **Writing in the user's voice.** Read three to five of their past messages to the same person or channel, and match the greeting, the language, and the tone. Match their length only where they carried as much information. Make one request per message.
-- **Editing someone's text.** Keep every decision, fact, number, name, and open question, and keep the author's voice. Restructure freely, and list what you removed. If the original has a gap, ask about it instead of filling it.
+- **Editing someone's text.** Keep every decision, fact, number, name, and open question, and keep the author's voice, including their punctuation unless they want the text to sound less like AI. Restructure freely, and list what you removed. If the original has a gap, ask about it instead of filling it.
 - **Convincing someone.** Start from the reader's problem, in their words. How much of the problem you state depends on how aware of it the reader already is. Back each claim with real proof, such as a number, a customer, or a demo, never invented, and ask for one action. If the project has a positioning file (`.agents/positioning.md`, `POSITIONING.md`, or `.agents/product-marketing-context.md`), read it first.
 - **Instructing a model.** Give the reason for each instruction, so that the model can apply it to cases that the text doesn't name. Describe the goal, and leave the method to the model, unless the method is a convention or a fact that it can't work out. Explain the cost of a mistake instead of writing ALWAYS or NEVER, and keep each instruction in one place.
 - **Writing in another language.** Write in the reader's language, and follow its conventions for punctuation, formality, and word order.

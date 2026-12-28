@@ -1,6 +1,6 @@
 ---
 name: distill
-description: Ask whether each contract in a change, a subsystem, a spec or a list of review findings should exist, and propose the smallest correct one. Proposal only. Use only when the user types /distill.
+description: Ask whether each contract in a change, a subsystem, a spec or a list of review findings should exist, and propose the smallest correct one. Proposal only. Use only when the user asks for it by name, such as /distill or $distill.
 disable-model-invocation: true
 ---
 

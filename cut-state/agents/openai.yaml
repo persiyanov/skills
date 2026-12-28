@@ -1,0 +1,7 @@
+interface:
+  display_name: "cut-state"
+  short_description: "Find and remove state that does not earn its place"
+  default_prompt: "Use $cut-state to find stored state that does not earn its place and remove it."
+
+policy:
+  allow_implicit_invocation: false

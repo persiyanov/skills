@@ -49,8 +49,6 @@ Every step ends on a **completion criterion**, the condition that tells the agen
 - **Clarity**: can the agent tell done from not-done? A vague bound ("understanding reached") invites **premature completion**: ending the step before it is genuinely done, attention slipping to _being done_. The visible steps still ahead (the **post-completion steps**) supply the pull; the criterion's clarity is the resistance. Defend in order: **sharpen the bound first** (local and cheap); only if it is irreducibly fuzzy _and_ you observe the rush, hide the later steps by splitting the sequence. Hiding only works across a real context boundary (a hand-off or a subagent dispatch; an inline call leaves the later steps in context and clears nothing).
 - **Demand**: how much it requires. "Every modified model accounted for" asks for more than "produce a change list". Demand drives **legwork** (the digging the agent does within the work), so ask only for what the result needs: current models already check their own work, and an exhaustive bar on a small task buys time and cost, not quality.
 
-The strongest criteria are checkable, and ask for no more than the result needs.
-
 ## When to split
 
 Splitting one document into two spends one of the two loads, so split only when the cut earns it:

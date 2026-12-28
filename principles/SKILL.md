@@ -1,6 +1,6 @@
 ---
 name: principles
-description: Thinking, product, and engineering principles, with an index and one reference file for each principle. Load it when a task has a real design, product, or engineering decision to make, such as a new feature, a refactor, a migration, or a root cause that isn't clear. Also load it when the user invokes /principles, names a principle, or asks for common sense or first principles. Skip it for casual questions and changes whose shape is already settled.
+description: Thinking, product, and engineering principles, with an index and one reference file for each principle. Load it at the start of a non-trivial task, such as designing, implementing, refactoring, debugging, migrating, reviewing, or shipping code, making a product or UX decision, or writing something that a user or customer reads. Also load it when the user invokes /principles, names a principle, or asks for common sense or first principles. Skip it for casual questions and trivial mechanical edits.
 ---
 
 # Principles

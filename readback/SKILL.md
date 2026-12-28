@@ -1,6 +1,6 @@
 ---
 name: readback
-description: Restate the user's request so they can confirm it before work begins. Use only when the user types /readback.
+description: Restate the user's request so they can confirm it before work begins. Use only when the user asks for it by name, such as /readback or $readback.
 disable-model-invocation: true
 ---
 

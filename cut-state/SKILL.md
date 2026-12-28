@@ -1,6 +1,6 @@
 ---
 name: cut-state
-description: Find stored state that doesn't earn its place in a codebase, and remove it. Use only when the user types /cut-state.
+description: Find stored state that doesn't earn its place in a codebase, and remove it. Use only when the user asks for it by name, such as /cut-state or $cut-state.
 disable-model-invocation: true
 ---
 
