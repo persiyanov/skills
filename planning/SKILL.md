@@ -26,7 +26,7 @@ Default to one PR per plan. If multi-repo, one PR per repo. Unless there's a str
 
 With one ticket, skip this step and start building.
 
-Otherwise write the plan in the format under Files, and check that everything the spec asks for falls under a ticket. Then /show-me the plan and what each ticket changes, as it is today and as proposed, and start building: the approved spec already covers the plan. If the plan changes what the user decided, or adds a cost or a risk they haven't seen, follow "When the spec or plan is wrong" below.
+Otherwise write the plan in the format under Files, and check that everything the spec asks for falls under a ticket. Then /show-me the plan and what each ticket changes, as it is today and as proposed. Ask for plan approval.
 
 ## 4. Build
 
@@ -47,7 +47,7 @@ If an acceptance check or the next ticket needs a merge, a deploy or a person, s
 ## 5. Open the PR
 
 1. Its linters and affected tests pass.
-2. Run /zen-review on its full diff and verify its fixes. When the PR changes what people see, also run /design-review on the build.
+2. Run /zen-review on its full diff and verify its fixes. When the PR changes what people see, also run /design-review in full mode on the build.
 3. Open the PR once you judge it ready. The description says how it was validated, the reviews included, and links the spec.
 
 ## 6. Get it merge-ready
@@ -58,7 +58,7 @@ You're done when every ticket's acceptance check passes and every PR is merge-re
 
 ## When the spec or plan is wrong, or the code shows a simpler way
 
-- **A decision the user made must change, or a new one, such as a cost or a risk they haven't seen, needs their judgment:** return to /brainstorming with the fact before you build around it. A workaround makes the spec false, and the next change relies on it.
+- **A decision the user made must change, or a new one needs their judgment:** return to /brainstorming with the fact before you build around it. A workaround makes the spec false, and the next change relies on it.
 - **Anything else:** change it and tell the user.
 
 ## Tests
